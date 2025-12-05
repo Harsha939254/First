@@ -1,0 +1,28 @@
+.homeContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  border: 2px solid blue;
+}
+
+/* The key: this container must be flex row */
+.homeSubContainer {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+}
+
+/* Sidebar stays left */
+.homeSideBarContainer {
+  width: 300px;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e8f0;
+}
+
+/* Home content on the right */
+.homeDisplay {
+  background-color: #f9f9f9;
+  flex-grow: 1;
+  height: 500px;
+  margin-left: 200px;
+}

@@ -1,0 +1,130 @@
+/* FIXED SIDEBAR */
+.sidebar-container {
+  width: 200px;
+  height: calc(100vh - 70px);
+  position: fixed;
+  top: 70px;
+  left: 0;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 0px;
+  border-right: 1px solid #cccccc;
+  box-shadow: 2px 0px 8px rgba(0, 0, 0, 0.05);
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.sidebar-container.dark {
+  background-color: #181818;
+  border-right: 1px solid #424242;
+  box-shadow: 2px 0px 8px rgba(255, 255, 255, 0.05);
+}
+
+.menu-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+/* menu items */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px;
+  text-decoration: none;
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 500;
+  height: 30px;
+  width: 100%;
+  border-radius: 6px;
+  transition:
+    background-color 0.25s ease,
+    transform 0.15s ease;
+}
+
+.dark .sidebar-item {
+  color: #e2e8f0;
+}
+
+/* Hover beautification */
+.sidebar-item:hover {
+  background-color: #e2e8f0;
+  transform: translateX(4px);
+}
+
+.dark .sidebar-item:hover {
+  background-color: #383838;
+}
+
+/* active item */
+.sidebar-item.active {
+  background-color: #d7e3f3;
+  font-weight: 600;
+  border-left: 4px solid #3b82f6;
+  padding-left: 6px;
+}
+
+.dark .sidebar-item.active {
+  background-color: #383838;
+  border-left: 4px solid #90cdf4;
+}
+
+/* icons */
+.icon {
+  font-size: 22px;
+  opacity: 0.9;
+  transition: 0.2s;
+}
+
+.sidebar-item:hover .icon {
+  opacity: 1;
+}
+
+/* bottom section */
+.bottom-section {
+  display: flex;
+  flex-direction: column;
+  color: #1e293b;
+  padding: 0px 10px;
+}
+
+.dark .bottom-section {
+  color: #e2e8f0;
+}
+
+.pp {
+  font-weight: bold;
+  color: #00306e;
+  margin-bottom: 10px;
+  letter-spacing: 0.4px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.social-icons img {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.12);
+}
+
+.p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  opacity: 0.9;
+}
